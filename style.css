@@ -1,0 +1,92 @@
+body{
+    background-image:url(./img/anhnen.png);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    user-select: none;
+}
+/* Phần trang chủ*/
+h1{
+    margin: auto;
+    text-align: center;
+    width: 170px;
+}
+h1:hover{
+    color: pink;
+}
+a:hover{
+    color:rgb(10, 236, 244);
+}
+a{
+    text-decoration: none;
+}
+a:active{
+    color: peru;
+}
+.trangchu{
+
+    margin-top: -8px;
+    margin-left: -8px;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+}
+
+.anhtrangchu{
+    margin:auto;
+    margin-top: -29px;
+    text-align: center;
+    width:50%;
+    opacity: 0.4;
+}
+
+.anhtrangchu:hover{
+    opacity: 1;
+}
+
+.than{
+  display: flex;
+  justify-content:center;
+  margin: auto;
+  width: 100%;
+  width: 950px;
+}
+.than{
+    margin-top: 50px;
+}
+.thanhtich{
+    border-radius: 24%;
+     width: 30.5%;
+  padding: 5px;
+  text-align: center;
+  opacity: 0.4;
+}
+.thanhtich:hover{
+    padding-top: 30px;
+    opacity: 1;
+
+}
+.thanhvien{
+    border-radius: 24%;
+    width: 30.5%;
+    padding: 5px;
+    text-align: center;
+     opacity: 0.4;
+}
+.thanhvien:hover{
+    padding-top: 30px;
+    opacity: 1;
+}
+.hoatdong{
+    border-radius: 24%;
+    width: 30.5%;
+    padding: 5px;
+    text-align: center;
+    opacity: 0.4;
+}
+.hoatdong:hover{
+    padding-top: 30px;
+    opacity: 1;
+}
+
